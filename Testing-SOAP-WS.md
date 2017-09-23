@@ -1,3 +1,7 @@
+https://docs.google.com/document/d/1R72rDdePrgB7W2zr_BdUJblbfJxFRv5C8Fj4JHoE1t8/edit
+
+
+
 Example:
 
 http://www.dneonline.com/calculator.asmx
@@ -31,6 +35,8 @@ https://tekhnetodo.herokuapp.com/api/lists
             host.Run();
         }        
     }
+
+
 
 
 
